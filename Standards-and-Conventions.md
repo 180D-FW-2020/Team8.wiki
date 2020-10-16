@@ -1,3 +1,3 @@
 ### Branch Names
 
-`block_name/user_name/feature`
+`<block_name>/<user_name>/<feature>`
