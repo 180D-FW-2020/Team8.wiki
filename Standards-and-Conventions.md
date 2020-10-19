@@ -16,7 +16,7 @@ Try to keep comments to a minimum but don't leave methods bare. At the very leas
 
 **Standard Vars**: `[name]` , all lowercase and preferably no underscores.
 
-**Booleans**: `is[Descriptor]` , with the descriptor capitalized.
+**Booleans**: `[isName]` , with the name capitalized.
 
 ### Code Structure
 
