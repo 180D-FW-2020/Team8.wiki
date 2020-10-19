@@ -22,5 +22,7 @@ Try to keep comments to a minimum but don't leave methods bare. At the very leas
 
 Separate functionalities into distinct functions as often as possible. Modular design is S-tier. Create error handlers as separate functions. Main functions should be small, with majority of functionality contained within calls to other functions. Main functions should only exist within test scripts, core framework should only contain functions.
 
+**Tabs vs. Spaces**: SPACES. END OF STORY. Tell your text editor to print **4** spaces when you hit the TAB key.
+
 Global vars: allowed? TBD
 
