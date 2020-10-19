@@ -9,8 +9,11 @@ Try to keep comments to a minimum but don't leave methods bare. At the very leas
 ### Code Naming
 
 **Classes**: `[Name]` , capitalize each word in the name.
-**Functions**: `[thingName]` or [thing_name]` , depending on use cases. If function is part of the callable framework or is general, use the former. If function is a helper or is specialized, use the latter.
+
+**Functions**: `[thingName]` or `[thing_name]` , depending on use cases. If function is part of the callable framework or is general, use the former. If function is a helper or is specialized, use the latter.
+
 **Standard Vars**: `[name]` , all lowercase and preferably no underscores.
+
 **Booleans**: `is[Descriptor]` , with the descriptor capitalized.
 
 ### Code Structure
