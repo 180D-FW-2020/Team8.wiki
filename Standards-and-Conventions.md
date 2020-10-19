@@ -1,6 +1,7 @@
 ### Branch Names
 
-`<block_name>/<user_name>/<feature>`
+**features**: `<block_name>/<user_name>/<feature>`
+**bugfixes**: `<fix_id>` (branches should be named/generated from issues)
 
 ### Commenting
 
