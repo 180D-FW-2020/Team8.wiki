@@ -7,7 +7,7 @@ python version: 3.6.12
 `python -m pip install SpeechRecognition`
 
 ## MQTT
-conda install -c conda-forge paho-mqtt`
+`conda install -c conda-forge paho-mqtt`
 
 ## homography
 
