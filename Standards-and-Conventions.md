@@ -26,5 +26,5 @@ Separate functionalities into distinct functions as often as possible. Modular d
 
 **Tabs vs. Spaces**: SPACES. END OF STORY. Tell your text editor to print **4** spaces when you hit the TAB key.
 
-Global vars: allowed
+**Global vars**: allowed
 
