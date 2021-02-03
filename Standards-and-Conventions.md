@@ -1,3 +1,5 @@
+This is for code contributors only. If you are looking for example usage of the package or source code documentation, see [Example Guide](https://github.com/180D-FW-2020/Team8/wiki/Example-Guide) and [Technical Docs](https://github.com/180D-FW-2020/Team8/wiki/Technical-Documentation), respectively.
+
 ### Branch Names
 
 **Features**: `<block_name>/<user_name>/<feature>`
