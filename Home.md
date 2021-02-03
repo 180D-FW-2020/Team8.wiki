@@ -7,7 +7,7 @@ The goal of this project is to make an augmented reality toolkit (and simplified
 
 ## Project Components
 - Gesture Recognition
-- Object Location
-- Sports Enhancement
-- Screen Embedding
+- Hand Tracking
+- Speech-to-Text
+- Image Overlay
 
