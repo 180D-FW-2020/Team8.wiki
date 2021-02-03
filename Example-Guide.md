@@ -1,1 +1,1 @@
-A walkthrough of the included example program and its capabilities can be found here. For documentation of the source code, see the [Technical Docs](https://github.com/180D-FW-2020/Team8/wiki/User-Documentation).
+A walkthrough of the included example program and its capabilities can be found here. For documentation of the source code, see the [Technical Docs](https://github.com/180D-FW-2020/Team8/wiki/Technical-Documentation).
