@@ -14,7 +14,7 @@ Found in `src/envrd/audio`. Speech-to-text functionality is implemented in the `
 * `addKeyPhrase` {args: `keyphrase:str`}: adds `keyphrase` to _`phrases`_.
 * `removeKeyPhrase` {args: `keyphrase:str`}: removes `keyphrase` from _`phrases`_.
 * `resetCurrentPhrase` {args: none}: sets _`current_phrase`_ to None.
-* `resetDetection` {args: `phrase`}: sets the value of `phrase` in _`phrases`_ to False, given that `phrase` exists as a key.
+* `resetDetection` {args: `phrase:str`}: sets the value of `phrase` in _`phrases`_ to False, given that `phrase` exists as a key.
 
 
 ## GUI
