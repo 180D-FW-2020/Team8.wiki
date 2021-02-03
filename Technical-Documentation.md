@@ -3,7 +3,7 @@ An overview for the various modules of MEAT and their class references are provi
 Some member _`variables`_ and `methods` for each class are excluded; they are not intended to be called directly and thus are not presented here.
 
 ## Audio
-Found in `src/envrd/audio`. Speech-to-text functionality is implemented in the `audio` module, in which microphone device handling, listening, and phrase recognition are defined.
+Found in **src/envrd/audio**. Speech-to-text functionality is implemented in the `audio` module, in which microphone device handling, listening, and phrase recognition are defined.
 
 ***
 
@@ -18,10 +18,10 @@ Found in `src/envrd/audio`. Speech-to-text functionality is implemented in the `
 
 
 ## GUI
-Found in `src/gui`. All UI elements and display functionalities are present here. For image processing and computer vision classes, see **Image Processing**. All PyQt-based classes have "signals" and "slots"; these are part of PyQt's event-driven schema. More information [here](https://www.learnpyqt.com/tutorials/signals-slots-events/).
+Found in **src/gui**. All UI elements and display functionalities are present here. For image processing and computer vision classes, see **Image Processing**. All PyQt-based classes have "signals" and "slots"; these are part of PyQt's event-driven schema. More information [here](https://www.learnpyqt.com/tutorials/signals-slots-events/).
 
 ***
 
-`class EmoteWidget`: subclass of PyQt's QWidget, spawns and manages emote pop-up animations.
+`class EmoteWidget`: subclass of PyQt's QWidget, spawns and manages emote pop-up animations. Found in **animations.py**.
 * _`test:pyqtSignal(None)`_: connected to `create_animation`.
-* `create_animation` {args: `imgname:str`}: spawns a new QLabel object which displays the image of `imgname` at a random position and animates it with a random distance, direction, and motion pattern. The animation also fades the image in and out during the animation lifetime (set to 3000ms by default). Once the animation completes, the object is removed from the widget context and deleted.
+* `create_animation` {args: `imgname:str`}: spawns a new QLabel object which displays the image of `imgname` (based on images included in **data/resources.py**) at a random position and animates it with a random distance, direction, and motion pattern. The animation also fades the image in and out during the animation lifetime (set to 3000ms by default). Once the animation completes, the object is removed from the widget context and deleted.
