@@ -1,4 +1,4 @@
-python version: 3.6.12
+python version: 3.6 (higher versions are untested and may introduce errors)
 
 ## audio
 `sudo apt-get install portaudio19-dev python-all-dev python3-all-dev libpulse-dev swig`
