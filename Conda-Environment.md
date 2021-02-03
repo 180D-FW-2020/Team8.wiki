@@ -13,6 +13,7 @@ python version: 3.6.12
 `conda install -c conda-forge paho-mqtt`
 
 ## homography
+`conda install -c conda-forge opencv=4.1.1`
 
 ## handtrack
 
