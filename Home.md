@@ -10,4 +10,5 @@ The goal of this project is to make an augmented reality toolkit (and simplified
 - Hand Tracking
 - Speech-to-Text
 - Image Overlay
+- Messaging
 
