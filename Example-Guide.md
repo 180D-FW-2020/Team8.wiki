@@ -29,6 +29,8 @@ You must have a working camera and microphone on your host machine in order to p
 
 When you start the program, you will see a UI window appear: ![test](https://lh3.googleusercontent.com/jZHjypAk9m2joC2L6mlRvMDQjI29prKhQJ819z7pqHbytAmGSp6pfSIGS9HlYPmbO09qNffCnJHIW0p6UuKkdpgyubT6_i6M0MHkoHGEM-dsg3HExy51r-omF-7gEhBVrP4XVZ3Lq-sEKGo3Y9TblyM79onyHvrg-MLDdboqJFXKKvtoDDefwXFUIMl9A0mgFI7lm5a67WyioOlfltRm2V3xVb4MkiyzOmpM8hVx32x6Y3z3isTYbAlcokoOSNEx7mtBpJygz48bzwPKY-qxIYH3GABASVwK-04kTvzFR7zSo0TwMuFoy23wwsT_RmB7yJbAiXvMsQzspKLfqMYrZDoCjBRp1_knMDSTI_FXJJnTVwlTLVnnGZFQsBjJcP-sVLZ2vgQeGEqdnvJUFdaS2mPw3cwmPG2UJOmmxR4wEaHade-wFpy6zJOz84XMWqS6Ob-eq_68zGxjoMY0D2706QyixqHPqI5af-LnEXQQPcHrVQcOfMdL16acXybq9m4ozm70ddsDLwto0Rf6g9iQKqJDhhJ_9gy7zIDSEttPIZWx8eZcnnvJBVE50A7JOzAnFm8aIRIAQztulGYQZOro0DGsdyt_n5veJ5E2Jy8F_gv-ZAbV0B1hHr82FtaWhvr9IfgEi6UBiaim7Lh7rqsQSUi5HxFE5tDvWfzjiFBsPZHbDnAxpQ3JXPwXotVR=w660-h503-no?authuser=1)
 
+### Usage
+
 From this initial window, say **'start chatbox'** to pull up the chatbox window. The image overlay module will be looking for the image in `FILEPATH` within the camera frame. Display the image on a device or print out the image and hold it to the camera; the image overlay should place the chatbox window over it. 
 
 From here, connections will be established to 3 separate MQTT servers. If you have an IMU connected, you can make a swipe gesture (horizontal translation + yaw rotation) to switch between the displayed message board. Emotes that are received will only be animated for the currently active board. 
@@ -38,3 +40,5 @@ You can start a speech-to-text message over MQTT by saying **'send message'**. T
 At any time during the message send process, you can say **'cancel'** to return back to the main window.
 
 If you would like to send an emote, simply say **'slash emotename'** (replace emotename with the name of the desired emote -- see above) in your message and the MQTT manager will automatically recognize it. 
+
+To close the chatbox, simply say **'close chatbox'**.
