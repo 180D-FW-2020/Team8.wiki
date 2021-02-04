@@ -37,4 +37,4 @@ You can start a speech-to-text message over MQTT by saying **'send message'**. T
 
 At any time during the message send process, you can say **'cancel'** to return back to the main window.
 
-If you would like to send an emote, simply say **'slash <emote name>'** (replace <emote name> with the name of the desired emote -- see above) in your message and the MQTT manager will automatically recognize it. 
+If you would like to send an emote, simply say **'slash emotename'** (replace emotename with the name of the desired emote -- see above) in your message and the MQTT manager will automatically recognize it. 
