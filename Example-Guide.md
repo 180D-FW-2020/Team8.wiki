@@ -27,7 +27,7 @@ Enter the `src/gui` directory from your terminal and run the command `python app
 
 You must have a working camera and microphone on your host machine in order to properly run this program. The better the microphone, the more likely the speech-to-text feature will correctly recognize phrases.
 
-When you start the program, you will see a UI window appear: ![test](https://lh3.googleusercontent.com/jZHjypAk9m2joC2L6mlRvMDQjI29prKhQJ819z7pqHbytAmGSp6pfSIGS9HlYPmbO09qNffCnJHIW0p6UuKkdpgyubT6_i6M0MHkoHGEM-dsg3HExy51r-omF-7gEhBVrP4XVZ3Lq-sEKGo3Y9TblyM79onyHvrg-MLDdboqJFXKKvtoDDefwXFUIMl9A0mgFI7lm5a67WyioOlfltRm2V3xVb4MkiyzOmpM8hVx32x6Y3z3isTYbAlcokoOSNEx7mtBpJygz48bzwPKY-qxIYH3GABASVwK-04kTvzFR7zSo0TwMuFoy23wwsT_RmB7yJbAiXvMsQzspKLfqMYrZDoCjBRp1_knMDSTI_FXJJnTVwlTLVnnGZFQsBjJcP-sVLZ2vgQeGEqdnvJUFdaS2mPw3cwmPG2UJOmmxR4wEaHade-wFpy6zJOz84XMWqS6Ob-eq_68zGxjoMY0D2706QyixqHPqI5af-LnEXQQPcHrVQcOfMdL16acXybq9m4ozm70ddsDLwto0Rf6g9iQKqJDhhJ_9gy7zIDSEttPIZWx8eZcnnvJBVE50A7JOzAnFm8aIRIAQztulGYQZOro0DGsdyt_n5veJ5E2Jy8F_gv-ZAbV0B1hHr82FtaWhvr9IfgEi6UBiaim7Lh7rqsQSUi5HxFE5tDvWfzjiFBsPZHbDnAxpQ3JXPwXotVR=w660-h503-no?authuser=1)
+When you start the program, you will see a UI window appear.
 
 ### Usage
 
