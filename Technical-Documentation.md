@@ -20,6 +20,12 @@ Found in **src/envrd/audio**. Speech-to-text functionality is implemented in the
 ## GUI
 Found in **src/gui**. All UI elements and display functionalities are present here. For image processing and computer vision classes, see **Image Processing**. All PyQt-based classes have "signals" and "slots"; these are part of PyQt's event-driven schema. More information [here](https://www.learnpyqt.com/tutorials/signals-slots-events/).
 
+## MQTT server
+
+## Gesture Detector
+
+## Hand Tracker
+
 ***
 
 `class EmoteWidget`: subclass of PyQt's QWidget, spawns and manages emote pop-up animations. Found in **animations.py**.
