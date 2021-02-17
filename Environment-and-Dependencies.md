@@ -16,8 +16,11 @@ python version: 3.6 (higher versions are untested and may introduce errors)
 `conda install -c conda-forge opencv=4.1.1`
 
 ## handtrack
+`conda install -c conda-forge opencv=4.1.1`
 
 ## gesture
+`conda install -c conda-forge cvxpy`
+`conda install pandas`
 
 ## UI
 `conda install -c anaconda pyqt`
