@@ -31,6 +31,8 @@ Found in **src/gui**. All UI elements and display functionalities are present he
 ## MQTT server
 `class MQTTLink` : subclass of PyQt's QWidget, manages the sending and acknowledgement of messages between users. Also stores and manages network information and can be polled for such by investigating the current state of the *`_MQTTLink__data_packet`* or *`_MQTTLINK__network_users`* member variables. Found in **mqtt_net.py**.
 
+***
+
 **Public Member functions:**
 
 - `__init__(self,topic : str, user_id : str, color : list = [255,255,255], debug = True , parent=None)`: constructor setting up the link for a single user, takes the MQTT board to write to and the user's information.
@@ -51,6 +53,8 @@ Found in **src/gui**. All UI elements and display functionalities are present he
 ## Gesture Detector
 It should be noted that all forms of gesture detection feature integration with the `MQTTLink` object as to facilitate communication between a given controller and a given user. This will allow for the triggering of unique events on the client when the controller detects a gesture.
 
+***
+
 ### Thresholding
 
 The implementation for this is a little less object based--and more script oriented as the controller should be running a designated script. This lack of object oriented programming is changed in the SVM classifier as it is inherently a more complex implementation. The controller can be either run by itself by using the command: `python berryIMU.py`. This will run the script with inbuilt mqtt server with some default parameters. One can also choose to write a python file and include `import berryIMU`. The designated API is as follows:
@@ -63,7 +67,9 @@ This classifier supports three states--up, neutral, and down. These states have 
 ### SVM Classification
 
 **Training**: 
+
 **Validation**:
+
 **Real Time Classification**:
 
 ## Hand Tracker
