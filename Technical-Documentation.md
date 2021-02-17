@@ -53,6 +53,13 @@ It should be noted that all forms of gesture detection feature integration with 
 
 ### Thresholding
 
+The implementation for this is a little less object based--and more script oriented as the controller should be running a designated script. This lack of object oriented programming is changed in the SVM classifier as it is inherently a more complex implementation. The controller can be either run by itself by using the command: `python berryIMU.py`. This will run the script with inbuilt mqtt server with some default parameters. One can also choose to write a python file and include `import berryIMU`. The designated API is as follows:
+
+- `runIMU(mqtt_test, reciever)`: this must be passed a MQTTLink object (defined above) and a designated receiver. Note, the receiver must match the name of another user for the link to connect to a specific user.
+
+**Notes:**
+This classifier supports three states--up, neutral, and down. These states have thresholds with the boundaries being +/- 60 degrees respectively. This is calculated using kalman filtering as provided by the berryIMU example code (tuning a separate kalman filter was not really a logical response). The functions built up will not send any information corresponding to the neutral state, but will send a single message in the format specified by `gest_schema.json` when a change of state occurs. The message will correspond to the most current state.
+
 ### SVM Classification
 
 **Training**: 
