@@ -20,6 +20,7 @@ python version: 3.6 (higher versions are untested and may introduce errors)
 
 ## gesture
 `conda install -c conda-forge cvxpy`
+
 `conda install pandas`
 
 ## UI
