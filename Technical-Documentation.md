@@ -47,5 +47,14 @@ Found in **src/gui**. All UI elements and display functionalities are present he
 - optional debug state where print statements become active allowing the developer to have easy access to a multithreaded application and see the messages output by the server
 
 ## Gesture Detector
+It should be noted that all forms of gesture detection feature integration with the `MQTTLink` object as to facilitate communication between a given controller and a given user. This will allow for the triggering of unique events on the client when the controller detects a gesture.
+
+### Thresholding
+
+### SVM Classification
+
+**Training**: 
+**Validation**:
+**Real Time Classification**:
 
 ## Hand Tracker
