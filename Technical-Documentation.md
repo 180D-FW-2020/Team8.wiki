@@ -29,6 +29,19 @@ Found in **src/gui**. All UI elements and display functionalities are present he
 
 
 ## MQTT server
+`class MQTTLink` : subclass of PyQt's QWidget, manages the sending and acknowledgement of messages between users. Also stores and manages network information and can be polled for such by investigating the current state of the `_MQTTLink__data_packet` or `_MQTTLINK__network_users` member variables. Found in **mqtt_net.py**.
+** Public Member functions**
+-`__init__(self,topic : str, user_id : str, color : list = [255,255,255], debug = True , parent=None)`: constructor setting up the link for a single user, takes the MQTT board to write to and the user's information.
+-`send(message : dict = {}): sends a message to the board of form specified by `msg_schema.json`. Details the final destination of the message
+-`listen()` : starts the server listening to the board in a new thread. Will allow messages to be received in the format specified by `msg_schema.json`. This is implemented in the *__recieve__(message)* function.
+**Signals**: 
+- `message`: passes a filtered dictionary containing an array of messages in the form of `msg_schema.json` or a single one. This event allows interaction with any desired implementation of the server with a PyQt frontend.
+
+**Additional features**: 
+- Server uses stop and wait automatic repeat requests to ensure that the receiving user will get the intended message--even if they lose connectino to the MQTT board or are currently offline. 
+- maintains network information and can be polled for such
+- retains number of messages sent
+- optional debug state where print statements become active allowing the developer to have easy access to a multithreaded application and see the messages output by the server
 
 ## Gesture Detector
 
