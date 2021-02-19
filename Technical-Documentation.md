@@ -73,3 +73,32 @@ This classifier supports three states--up, neutral, and down. These states have 
 **Real Time Classification**:
 
 ## Hand Tracker
+
+## Homography
+Found in **src/imgproc/video_embedder/vid_embed_gui**. Generates a mask on a video feed image on top of the chosen model image and overlays video playback. Core homography functionality with PyQt integration outlined in `class VideoOverlayCarousel`, which was later adapted to be integrated with main PyQt GUI application.
+
+`class VideoOverlayCarousel`: homography algorithm to generate a mask when detecting reference image within an OpenCV camera feed and overlay video playback. PyQt freezes the video playback to the initial frame, so the resulting implementation is closer to the image overlay used in the primary application. 
+*  `model:np.array` : reference image path. Homography will look for this image within the OpenCV camera feed.
+*  `overlay:dict` : dictionary containing videos in mp4 to be overlayed.
+*  `counter:int` : controls which video capture will be overlayed
+
+*  `run` {args: `videoimage:np.array`, `cameraimage:np.array`}: runs the video embedder that generates a mask overlay using homography. Makes function calls to private member functions `generateMatches` and `embed`, which finds keypoint matches between the model image `model:np.array` and camera image `cameraimage:np.array` and overlays a video frame `videoimage:np.array` on top of the camera feed, respectively. Handles the indexing logic for video carousel functionality and thresholding to generate accurate image overlay when appropriate.
+
+## AR Chat
+Found in **src/gui/archat**. Implements chatboard display on top of the homography-generated mask.
+
+***
+
+`class ARChat()`: generates UI display of multi-client chatboard. 
+*  `topic:str` : the mqtt topic the board is following.
+*  `messages:dict` : stores all string messages sent to the chatboard.
+*  `rooms:dict` : stores string names of all chatrooms available to the user.
+*  `roomIndex:int` : identifies which chatroom in the list of chatrooms is currently being displayed.
+*  `wordlimit:int` : constant integer representing number of characters allowed each line.
+*  `boardpath:str` : stores dir path where outputted image will be saved in.
+*  `stagedMessage:str` : stores information of message that is queued by user to send.
+
+*  `post` {args: `user:str`, `message:str`, `color:tup`, `time:dict`, `overflow:bool`}: posts a message to the currently-active chatboard. The message includes information about the user, their color, and time posted. Overflow is a default parameter that handles word overflow.
+*  `stage` {args: `message:str`, `index:int`}: queues a message to the user's staging area. The queued message is placed in the user's message box below the chat log. Index is a default parameter that handles word overflow.
+*  `getPath` {args: none}: returns the dir path where the outputted image will be saved.
+*  `addRoom` {args: `topic:str`}: appends topic to `rooms:dict`.
