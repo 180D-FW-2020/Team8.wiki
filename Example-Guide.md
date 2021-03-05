@@ -15,17 +15,34 @@ When you start the program, you will see a UI window appear, which should just i
 
 ### Usage
 
-From this initial window, say **'start chatbox'** to pull up the chatbox window. The image overlay module will be looking for the image in `Team8/data/gui/model_qr.png` within the camera frame. Display the image on a device or print out the image and hold it to the camera; the image overlay should place the chatbox window over it. 
+From this initial window, say **'place'** to pull up the chatbox window. The image overlay module will be looking for the image in `model_qr.png` within the camera frame.
 
-From here, connections will be established to 3 separate MQTT servers. If you have an IMU connected, you can make a swipe gesture (horizontal translation + yaw rotation) to switch between the displayed message board. Emotes that are received will only be animated for the currently active board. 
+From here, connections will be established to 3 separate MQTT servers. If you have an IMU connected, you can make an "up" or "down" gesture to switch between the displayed message board. Emotes that are received will only be animated for the currently active board. 
 
-You can start a speech-to-text message over MQTT by saying **'send message'**. The speech recognizer will listen for up to 5 seconds while you speak your message. After you finish saying your message (or after the timeout), you will be asked to confirm sending the transcribed phrase. You can say either **'yes'** or **'no'**. If you reject the message, you will be allowed to record another. If you accept, the message will be posted to the active board.
+You can start a speech-to-text message over MQTT by saying **'message'**. The speech recognizer will listen for up to 5 seconds while you speak your message. After you finish saying your message (or after the timeout), you will be asked to confirm sending the transcribed phrase. You can say either **'yes'** or **'no'**. If you reject the message, you will be allowed to record another. If you accept, the message will be posted to the active board.
 
 At any time during the message send process, you can say **'cancel'** to return back to the main window.
 
-If you would like to send an emote, simply say **'slash emotename'** (replace emotename with the name of the desired emote -- see above) in your message and the MQTT manager will automatically recognize it. 
+If you would like to send an emote, simply say **'slash emotename'** (replace emotename with the name of the desired emote -- see below) in your message and the MQTT manager will automatically recognize it. 
 
-To close the chatbox, simply say **'close chatbox'**.
+To close the chatbox, simply say **'return'**.
+
+There are also keybinds for these commands, should speech-to-text or IMU not work with your hardware.
+
+P - place
+
+R - return
+
+M - message
+
+C - cancel
+
+Y - yes
+
+N - no
+
+S - gesture up
+
 
 The following list includes the names of each currently-available emote:
 * !['grin'](https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/apple/271/grinning-face_1f600.png) - 'grin'
