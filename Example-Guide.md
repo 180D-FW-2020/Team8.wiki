@@ -9,6 +9,8 @@ Enter the `Team8/` directory from your terminal and run the command `python test
 
 You must have a working camera and microphone on your host machine in order to properly run this program. The better the microphone, the more likely the speech-to-text feature will correctly recognize phrases.
 
+You should also have a copy of `model_qr.png` (check the `data/gui` folder) in view of the camera - this QR code is the base on which the chatbox will be displayed. You can print the image on a piece of paper or display it on a smartphone or tablet screen; as long as the image is in frame, the chatbox can appear.
+
 When you start the program, you will see a UI window appear, which should just include a live video feed streamed from your primary camera device. 
 
 ### Usage
