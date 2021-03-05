@@ -1,7 +1,9 @@
 python version: 3.6 (higher versions are untested and may introduce errors)
 
 ## audio
-`sudo apt-get install portaudio19-dev python-all-dev python3-all-dev libpulse-dev swig`
+Linux: `sudo apt-get install portaudio19-dev python-all-dev python3-all-dev libpulse-dev swig` (replace apt-get with whatever package manager your distro uses)
+
+Windows: TODO
 
 `python -m pip install --upgrade pip pyaudio setuptools wheel`
 
