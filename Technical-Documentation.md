@@ -66,13 +66,27 @@ This classifier supports three states--up, neutral, and down. These states have 
 
 ### SVM Classification
 
-**Training**: 
+This section is broken into three different sections explaining the various moving parts to this classifier.
+**Data Set Creation**: This is done using the `gest_database_create.py` script. This script can be modified to add different amounts of data to our dataset. Additionally, it is expandable to allow for classes to be added dynamically so they may be trained on for our classification--thus the classifier is easily expandable to allow for addition of an arbitrary number of gestures to the dataset. The key function call in this script is as follows:
+- `IMUSampleObject: create_database(num_samples: int, database=None: Dataframe)`: This function takes in a number of samples that will be appended to each class the `IMUSampleObject` has been initialized to be aware of. Additionally, you can optionally pass in a pandas dataframe object if you wish to append the recorded data to a special database.
 
-**Validation**:
+This script and class was used to create a database classifying between a left swipe and a nondescript set of movements denoted as "garbage". 1000 total recordings were made for us to train our data on.
 
-**Real Time Classification**:
+**Training and Validation**: The aforementioned data was used to train a left swipe classifier. This was done using the `soft_SVM_trainer` object. This object is identical to our classifier, except that it actually implements the training capability and thus has the cvxpy dependency (that the raspberry pi cannot support due to a scipy conflict). This will optimize our linear classifier, and provide a method for classification. A breakdown of the functions used are shown below:
 
-## Hand Tracker
+-`train(self, train_data, train_label, backdoor=False):` takes in data with its associated labels and trains the classifier to have a set of classifiers that will optimally classify the labeled data for an arbitrary number of classes specified on initialization. the backdoor option allows us to use previously made files to skip the training process (used in the live recording).
+
+- `classify(self, test_data)` : this will take in test data and return a vector containing the results of the inner product with each of our classifiers and the test data. This gives us a metric upon which we can decide the most likely class in a one vs. one classification method.
+
+- `f(self, test_results)` : takes the results of the classify function and performs a multiplication with our allocaiton matrix that determines the label of our classification. This is used to determine the final label in testing.
+
+We trained our classifier on 800 data points and validated it on a set of 200 data points. We resulted in an 88.44% accuracy, which was satisfactory, and as a result we have saved the corresponding coefficients in a `*.csv` file in the data folder of our repo.
+
+**Real Time Classification**: This is done using the IMUSampleObject. For our project we have initialized it with a sampling rate of 30Hz, and 50 samples per measurement. This object uses a sliding window with 50% overlap to classify actions. The process of sampling at the given rate, classification, and updating a server through MQTT on the gesture results is all handled in a single function: `run()`. In live testing this performs quite well, there is the occasional misclassifcation, but the object itself is quite responsive.
+
+*Note: If you are having difficulty finding the IMU, there is an issue where newer versions of raspbian block access. This can be worked around by creating the file `/etc/udev/rules.d/99-i2c.rules` and adding the line `SUBSYSTEM=="i2c-dev", MODE="0666"` to the file. This will provide you with access if this situation applies to you.*
+
+***
 
 ## Homography
 Found in **src/imgproc/video_embedder/vid_embed_gui**. Generates a mask on a video feed image on top of the chosen model image and overlays video playback. Core homography functionality with PyQt integration outlined in `class VideoOverlayCarousel`, which was later adapted to be integrated with main PyQt GUI application.
