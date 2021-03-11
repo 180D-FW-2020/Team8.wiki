@@ -1,5 +1,11 @@
 python version: 3.6 (higher versions are untested and may introduce errors)
 
+# General: 
+
+- Linux: `./setup.sh` in the `Team8` directory should take care of the conda and pip installs described below generating the `meat` environment as intended.
+
+- Raspberry Pi: `./setup_rpi.sh` in the `Team8` directory should take care of the conda and pip installs described below generating the `meat` environment as intended for the controller.
+
 ## audio
 Linux: `sudo apt-get install portaudio19-dev python-all-dev python3-all-dev libpulse-dev swig` (replace apt-get with whatever package manager your distro uses)
 
