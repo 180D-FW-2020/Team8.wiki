@@ -74,7 +74,7 @@ This script and class was used to create a database classifying between a left s
 
 **Training and Validation**: The aforementioned data was used to train a left swipe classifier. This was done using the `soft_SVM_trainer` object. This object is identical to our classifier, except that it actually implements the training capability and thus has the cvxpy dependency (that the raspberry pi cannot support due to a scipy conflict). This will optimize our linear classifier, and provide a method for classification. A breakdown of the functions used are shown below:
 
--`train(self, train_data, train_label, backdoor=False):` takes in data with its associated labels and trains the classifier to have a set of classifiers that will optimally classify the labeled data for an arbitrary number of classes specified on initialization. the backdoor option allows us to use previously made files to skip the training process (used in the live recording).
+- `train(self, train_data, train_label, backdoor=False):` takes in data with its associated labels and trains the classifier to have a set of classifiers that will optimally classify the labeled data for an arbitrary number of classes specified on initialization. the backdoor option allows us to use previously made files to skip the training process (used in the live recording).
 
 - `classify(self, test_data)` : this will take in test data and return a vector containing the results of the inner product with each of our classifiers and the test data. This gives us a metric upon which we can decide the most likely class in a one vs. one classification method.
 
