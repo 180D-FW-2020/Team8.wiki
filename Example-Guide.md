@@ -61,3 +61,14 @@ The following list includes the names of each currently-available emote:
 * !['sad'](https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/apple/271/crying-face_1f622.png) - 'sad'
 * !['shock'](https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/apple/271/face-screaming-in-fear_1f631.png) - 'shock'
 * !['angry'](https://emojipedia-us.s3.dualstack.us-west-1.amazonaws.com/thumbs/120/apple/271/pouting-face_1f621.png) - 'angry'
+
+### Gesture Setup and running:
+This section details steps intended to be taken on the raspberry pi. Begin by setting up your IMU with the device (further info given in technical docs). Once this is done and conda is installed run `./setup_rpi.sh` to setup all software dependencies--this may take a while. Run `conda activate meat` to activate the environment that you just created. The following steps can be followed to run the controller:
+
+```
+cd src/envrd/gesture_detector
+python gesture_classifier_runner.py
+```
+
+This will run our pretrained model. The user can train their own model using the scripts provided and the steps outlined in the [Technical Documenation](https://github.com/180D-FW-2020/Team8/wiki/Technical-Documentation).
+
